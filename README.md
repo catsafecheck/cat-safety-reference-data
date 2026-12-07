@@ -6,9 +6,9 @@ A clean, structured reference repository documenting veterinary-sourced feline n
 
 ## Live Free Interactive Tools
 - **Universal Cat Food & Plant Safety Checker:** https://catsafecheck.com
-- **Cat Calorie & Wet/Dry Feeding Calculator:** https://catsafecheck.com/tools/cat-calorie-calculator/
-- **Cat Chocolate Toxicity Calculator:** https://catsafecheck.com/tools/chocolate-toxicity-calculator/
-- **Are Lilies Toxic to Cats? (14-Species Checker & 18-Hour Protocol):** https://catsafecheck.com/plants/are-lilies-toxic-to-cats/
+- **Cat Calorie & Wet/Dry Feeding Calculator: https://catsafecheck.com/tools/cat-calorie-calculator
+- **Cat Chocolate Toxicity Calculator:** https://catsafecheck.com/tools/chocolate-calculator
+- **Are Lilies Toxic to Cats? (14-Species Checker & 18-Hour Protocol):** https://catsafecheck.com/plants/lilies
 
 ---
 
